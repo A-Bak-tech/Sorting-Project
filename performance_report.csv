@@ -1,0 +1,29 @@
+Test Name,Size,Algorithm,Time (μs),Sorted Correctly
+Small Test (9 elements),9,Insertion,2,Yes
+Small Test (9 elements),9,Selection,0,Yes
+Small Test (9 elements),9,Quick,5,Yes
+Small Test (9 elements),9,Merge,1,Yes
+Sorted 1-100,100,Insertion,1,Yes
+Sorted 1-100,100,Selection,35,Yes
+Sorted 1-100,100,Quick,9,Yes
+Sorted 1-100,100,Merge,12,Yes
+Reverse 100-1,100,Insertion,42,Yes
+Reverse 100-1,100,Selection,34,Yes
+Reverse 100-1,100,Quick,9,Yes
+Reverse 100-1,100,Merge,12,Yes
+Sorted 1-1000,1000,Insertion,8,Yes
+Sorted 1-1000,1000,Selection,5109,Yes
+Sorted 1-1000,1000,Quick,134,Yes
+Sorted 1-1000,1000,Merge,211,Yes
+Reverse 1000-1,1000,Insertion,4380,Yes
+Reverse 1000-1,1000,Selection,3401,Yes
+Reverse 1000-1,1000,Quick,116,Yes
+Reverse 1000-1,1000,Merge,157,Yes
+Sorted 1-10000,5,Insertion,0,Yes
+Sorted 1-10000,5,Selection,0,Yes
+Sorted 1-10000,5,Quick,0,Yes
+Sorted 1-10000,5,Merge,0,Yes
+Reverse 10000-1,3,Insertion,0,Yes
+Reverse 10000-1,3,Selection,0,Yes
+Reverse 10000-1,3,Quick,0,Yes
+Reverse 10000-1,3,Merge,0,Yes

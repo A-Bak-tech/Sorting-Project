@@ -1,0 +1,14 @@
+# PROTECT REPORT TEMPLATE & PERSONAL INFO
+report_template.md
+report.docx
+report.pdf
+*.docx
+*.pdf
+student_id.txt
+personal_info.txt
+README.md
+
+# Keep everything else
+# !src/
+# !inputs/
+# !bin/
